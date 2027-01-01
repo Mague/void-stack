@@ -26,7 +26,7 @@ anyhow = { workspace = true }
 rusqlite = { workspace = true }
 reqwest = { workspace = true }
 dirs = { workspace = true }
-axum = { version = "0.7", features = ["ws"] }
+axum = { version = "0.8", features = ["ws"] }
 futures-util = "0.3"
 # Carga nvml.dll en tiempo de ejecucion: compila en cualquier maquina y, si no
 # hay driver NVIDIA, el broker sigue funcionando sin mediciones.
@@ -34,7 +34,7 @@ nvml-wrapper = "0.13"
 
 # El nombre de un proceso cuando NVML lo deja en blanco (elevados, de sistema).
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Threading", "Win32_System_Diagnostics_ToolHelp"] }
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_System_Threading", "Win32_System_Diagnostics_ToolHelp"] }
 
 [dev-dependencies]
 tempfile = "3"
